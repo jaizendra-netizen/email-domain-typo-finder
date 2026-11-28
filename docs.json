@@ -1,0 +1,10 @@
+{
+  "name": "email-domain-typo-finder",
+  "description": "Crystal CLI and library: flags email addresses whose domain is one or two typos away from a common mailbox domain and suggests the fix.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+name: email-domain-typo-finder
+version: 1.0.0
+description: Flag email addresses whose domain is a likely typo of a common mailbox domain (gmial.com, yaho.com) and print the corrected address.
+license: MIT
+crystal: ">= 1.10.0"
+authors:
+  - OneGTMLab
+targets:
+  email-domain-typo-finder:
+    main: src/cli.cr
